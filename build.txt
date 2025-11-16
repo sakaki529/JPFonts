@@ -1,7 +1,7 @@
 displayName = Kanamoji Fonts
 author = Cleyera
-version = 0.7
-homepage = https://steamcommunity.com/sharedfiles/filedetails/?id=2581155970
+version = 0.8
+homepage = https://steamcommunity.com/sharedfiles/filedetails/?id=2461784420
 hideCode = true
 hideResources = true
 includeSource = false

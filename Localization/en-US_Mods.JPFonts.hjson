@@ -1,0 +1,17 @@
+Configs: {
+	FontConfig: {
+		DisplayName: Font Config
+
+		UseKanamojiFonts: {
+			Label: Use Kanamoji Fonts / フォントを使用する
+			Tooltip:
+				'''
+				Uses custom fonts containing Kanamoji.
+				You can temporarily disable it by turning it off.
+				--------------------------------------
+				仮名文字を含むフォントを使用します。
+				Offにすることで、一時的に無効化できます。
+				'''
+		}
+	}
+}
