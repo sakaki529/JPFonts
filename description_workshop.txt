@@ -1,5 +1,5 @@
 ===========================================
-[h1]-Description-[/h1]
+[h1]Description[/h1]
 ===========================================
 Uses custom fonts containing Kanamoji.
 Please note that fonts from this mod are not contains some foreign fonts.
@@ -10,7 +10,7 @@ If you have issues, visit workshop page and report it.
 [Resource Pack version is also available here.](https://steamcommunity.com/sharedfiles/filedetails/?id=2461784420)
 
 ===========================================
-[h1]-For Japanese users / 日本語ユーザーの方へ-[/h1]
+[h1]For Japanese users / 日本語ユーザーの方へ[/h1]
 ===========================================
 本Modは、ゲーム内フォントを仮名文字を含んだものに変更するModです。
 Andy Boldをベースに仮名文字を混ぜ込んだフォントを使用することで、Terraria本来の雰囲気を崩さずに仮名文字を利用できます。
