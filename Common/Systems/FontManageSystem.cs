@@ -33,7 +33,7 @@ namespace JPFonts.Common.Systems
                 return;
             }
 
-            _fontConfig.OnSaveConfig -= OnSaveConfig;
+            _fontConfig?.OnSaveConfig -= OnSaveConfig;
             _fontConfig = null;
 
             SetVanillaFonts();
@@ -64,8 +64,6 @@ namespace JPFonts.Common.Systems
         // ---------------------------------------------------------------------
         private void SetJaFonts()
         {
-            // TODO: How does workshop change fonts?
-
             FontAssets.ItemStack = FontHub.Japanese.ItemStack;
             FontAssets.MouseText = FontHub.Japanese.MouseText;
             FontAssets.DeathText = FontHub.Japanese.DeathText;

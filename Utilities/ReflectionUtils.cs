@@ -26,9 +26,9 @@ namespace JPFonts.Utilities
             return $"{type.Namespace}.{name}";
         }
 
-
         // ---------------------------------------------------------------------
         /// <inheritdoc cref="FindMethod(Type, string, BindingFlags, Type[], ParameterModifier[])"/>
+        /// <typeparam name="T"> The type containing target member </typeparam>
         // ---------------------------------------------------------------------
         public static MethodInfo FindMethod<T>(string name, BindingFlags bindingFlags = CStrongestBindingFlag, Type[] argTypes = null, ParameterModifier[] refOutIdent = null)
         {

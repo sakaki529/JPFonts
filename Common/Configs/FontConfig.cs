@@ -13,7 +13,7 @@ namespace JPFonts.Common.Configs
         public override ConfigScope Mode => ConfigScope.ClientSide;
 
         [DefaultValue(true)]
-        public bool UseKanamojiFonts { get; set; }
+        public bool UseKanamojiFonts { get; set; } = true;
 
         public override void OnLoaded()
         {
